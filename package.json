@@ -1,0 +1,22 @@
+{
+  "name": "fexo-automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "codeceptjs run",
+    "test:suite": "codeceptjs run tests/financial_statement_suite_test.js",
+    "test:positive": "codeceptjs run tests/financial_statement_suite_test.js --grep \"Complete positive flow\"",
+    "test:negative": "codeceptjs run tests/financial_statement_suite_test.js --grep \"Negative:\"",
+    "test:headless": "HEADLESS=true codeceptjs run",
+    "test:debug": "codeceptjs run --debug",
+    "test:verbose": "codeceptjs run --verbose"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "codeceptjs": "^3.7.5",
+    "playwright": "^1.56.1"
+  }
+}
